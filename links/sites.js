@@ -1,13 +1,17 @@
 /*
  * 하늘스킬도배 — 현장별 시공 후기 데이터
  *
+ * 클립·인스타그램·유튜브 영상은 현장마다 내용이 같아서, 카드에는
+ * '블로그 시공 후기' 링크 하나만 보여 줍니다. (SNS 채널 바로가기는
+ * 페이지 위쪽 SNS 줄에 그대로 있습니다.)
+ *
  * 새 현장 글을 추가하려면 아래 SITES 배열 맨 위에 항목 하나를 복사해서 넣고
  * 제목·설명·태그·날짜·링크만 바꾸면 됩니다. (index.html 은 건드리지 않아도 됩니다.)
  *
  * - category : "skill"   → '스킬도배' 탭에 표시
  *              "general" → '일반·벽면도배' 탭에 표시
  * - tag      : 카드에 보여 줄 태그 (예: "스킬도배", "일반도배", "벽면도배")
- * - links    : 없는 링크는 null 로 두면 해당 버튼이 자동으로 숨겨집니다.
+ * - links.blog : 현장 시공 후기 블로그 글 주소 (없으면 null → 버튼 없이 카드만 표시)
  */
 window.HANEUL_SITES = [
   {
@@ -17,10 +21,7 @@ window.HANEUL_SITES = [
     category: "general",
     date: "2026.12",
     links: {
-      blog: "https://blog.naver.com/nuipo/224517255432",
-      clip: "https://naver.me/xEX4MtYl",
-      instagram: "https://www.instagram.com/p/DhKnyATCjuH/",
-      youtube: "https://youtube.com/shorts/y6TtNO74MFk"
+      blog: "https://blog.naver.com/nuipo/224517255432"
     }
   },
   {
@@ -30,10 +31,7 @@ window.HANEUL_SITES = [
     category: "general",
     date: "2026.12",
     links: {
-      blog: "https://blog.naver.com/nuipo/224517351541",
-      clip: "https://naver.me/GEdE5cNi",
-      instagram: "https://www.instagram.com/p/DhKnl-liOE4/",
-      youtube: "https://youtube.com/shorts/_RqeP_7BeVw"
+      blog: "https://blog.naver.com/nuipo/224517351541"
     }
   },
   {
@@ -43,10 +41,7 @@ window.HANEUL_SITES = [
     category: "skill",
     date: "2026.12",
     links: {
-      blog: "https://blog.naver.com/nuipo/224517176293",
-      clip: "https://naver.me/58qo5s0L",
-      instagram: "https://www.instagram.com/p/DhKnaoxibF7/",
-      youtube: "https://youtube.com/shorts/KRVrIgjsR_c"
+      blog: "https://blog.naver.com/nuipo/224517176293"
     }
   },
   {
@@ -56,10 +51,7 @@ window.HANEUL_SITES = [
     category: "skill",
     date: "2026.12",
     links: {
-      blog: "https://blog.naver.com/nuipo/224520533183",
-      clip: "https://naver.me/5Yo3vwA1",
-      instagram: "https://www.instagram.com/p/DhKfjDdCChN/",
-      youtube: "https://www.youtube.com/shorts/8hUdytatdvY"
+      blog: "https://blog.naver.com/nuipo/224520533183"
     }
   }
 ];

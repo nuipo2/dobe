@@ -4,9 +4,9 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>하늘스킬도배 | 천장 스킬도배·부분복원·일반도배 무료 링크 모음</title>
-<meta name="description" content="시스템에어컨 천장 스킬도배·부분복원·일반도배 — 도배사 이영규. 현장별 시공 후기와 블로그·클립·인스타그램·유튜브 링크를 한곳에 모았습니다.">
+<meta name="description" content="시스템에어컨 천장 스킬도배·부분복원·일반도배 — 도배사 이영규. 현장별 블로그 시공 후기와 클립·인스타그램·유튜브 채널 바로가기를 한곳에 모았습니다.">
 <meta name="theme-color" content="#0ea5e9">
-<link rel="canonical" href="https://nuipo2.github.io/links/">
+<link rel="canonical" href="https://nuipo2.github.io/dobe/links/">
 <link rel="icon" type="image/svg+xml" href="favicon.svg">
 <link rel="apple-touch-icon" href="favicon.svg">
 
@@ -15,11 +15,11 @@
 <meta property="og:site_name" content="하늘스킬도배">
 <meta property="og:locale" content="ko_KR">
 <meta property="og:title" content="하늘스킬도배 | 무료 링크 모음">
-<meta property="og:description" content="시스템에어컨 천장 스킬도배 · 부분복원 · 일반도배 (도배사 이영규) — 현장별 시공 후기와 블로그·클립·인스타·유튜브 링크 모음">
-<meta property="og:url" content="https://nuipo2.github.io/links/">
+<meta property="og:description" content="시스템에어컨 천장 스킬도배 · 부분복원 · 일반도배 (도배사 이영규) — 현장별 블로그 시공 후기와 SNS 채널 링크 모음">
+<meta property="og:url" content="https://nuipo2.github.io/dobe/links/">
 <meta name="twitter:card" content="summary">
 <meta name="twitter:title" content="하늘스킬도배 | 무료 링크 모음">
-<meta name="twitter:description" content="시스템에어컨 천장 스킬도배 · 부분복원 · 일반도배 — 현장별 시공 후기와 SNS 링크 모음">
+<meta name="twitter:description" content="시스템에어컨 천장 스킬도배 · 부분복원 · 일반도배 — 현장별 블로그 시공 후기와 SNS 채널 링크 모음">
 
 <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
@@ -274,11 +274,20 @@
 
   .site-list { display: flex; flex-direction: column; gap: 12px; }
   .site-card {
+    display: block;
     padding: 14px 14px 12px;
     background: #fff;
     border: 1px solid #e3eef8;
     border-radius: var(--radius);
     box-shadow: 0 4px 14px rgba(14, 165, 233, .07);
+    color: inherit;
+    text-decoration: none;
+    transition: transform .12s ease, border-color .12s ease, box-shadow .12s ease;
+  }
+  a.site-card:active {
+    transform: scale(.985);
+    border-color: #bae6fd;
+    box-shadow: 0 2px 8px rgba(14, 165, 233, .12);
   }
   .card-top {
     display: flex;
@@ -305,53 +314,27 @@
   }
   .card-title .br { color: var(--sky); font-weight: 700; }
   .card-desc {
-    margin: 0 0 12px;
+    margin: 0;
     font-size: 13.5px;
     color: #475569;
     line-height: 1.55;
   }
-  .link-main {
+  .card-cta {
     display: flex;
     align-items: center;
-    justify-content: center;
+    justify-content: space-between;
     gap: 6px;
-    padding: 10px;
+    margin-top: 11px;
+    padding: 9px 12px;
     border: 1px solid #bae6fd;
     border-radius: 12px;
     background: linear-gradient(135deg, #e0f2fe, #eff6ff);
     color: #1d4ed8;
-    font-size: 14px;
+    font-size: 13.5px;
     font-weight: 700;
-    text-decoration: none;
   }
-  .link-main:active { background: #dbeafe; }
-  .link-main .arrow { color: #60a5fa; font-weight: 800; }
-  .link-grid {
-    display: grid;
-    grid-template-columns: repeat(3, 1fr);
-    gap: 8px;
-    margin-top: 8px;
-  }
-  .link-chip {
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    gap: 5px;
-    padding: 8px 4px;
-    border: 1px solid var(--line);
-    border-radius: 11px;
-    background: #fff;
-    color: #334155;
-    font-size: 12.5px;
-    font-weight: 700;
-    text-decoration: none;
-  }
-  .link-chip svg { width: 16px; height: 16px; flex: none; }
-  .link-chip.clip { color: #03a94f; border-color: #bbf7d0; background: #f0fdf4; }
-  .link-chip.insta { color: #c13584; border-color: #fbcfe8; background: #fdf2f8; }
-  .link-chip.yt { color: #cc0000; border-color: #fecaca; background: #fff1f2; }
-  .link-chip:active { filter: brightness(.97); }
-  .link-grid .link-chip:only-child { grid-column: 1 / -1; }
+  .card-cta .label { display: flex; align-items: center; gap: 6px; }
+  .card-cta .arrow { color: #60a5fa; font-weight: 800; font-size: 16px; line-height: 1; }
 
   .empty {
     margin: 0;
@@ -480,12 +463,6 @@
   var tabs = Array.prototype.slice.call(document.querySelectorAll('.tab'));
   var state = { filter: 'all', query: '' };
 
-  var ICONS = {
-    clip: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="4"/><path d="M10 8.8l5.2 3.2L10 15.2z" fill="currentColor" stroke="none"/></svg>',
-    instagram: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.3" cy="6.7" r="1.1" fill="currentColor" stroke="none"/></svg>',
-    youtube: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2.5" y="5" width="19" height="14" rx="4"/><path d="M10.2 9.2l5 2.8-5 2.8z" fill="currentColor" stroke="none"/></svg>'
-  };
-
   function esc(value) {
     return String(value == null ? '' : value).replace(/[&<>"']/g, function (c) {
       return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c];
@@ -504,32 +481,22 @@
   function cardHtml(site) {
     var links = site.links || {};
     var isSkill = site.category === 'skill';
-    var chips = '';
-
-    if (links.clip) {
-      chips += '<a class="link-chip clip" href="' + esc(links.clip) + '" target="_blank" rel="noopener" aria-label="' + esc(site.title) + ' 네이버 클립">' + ICONS.clip + '<span>클립</span></a>';
-    }
-    if (links.instagram) {
-      chips += '<a class="link-chip insta" href="' + esc(links.instagram) + '" target="_blank" rel="noopener" aria-label="' + esc(site.title) + ' 인스타그램">' + ICONS.instagram + '<span>인스타</span></a>';
-    }
-    if (links.youtube) {
-      chips += '<a class="link-chip yt" href="' + esc(links.youtube) + '" target="_blank" rel="noopener" aria-label="' + esc(site.title) + ' 유튜브">' + ICONS.youtube + '<span>유튜브</span></a>';
-    }
-
-    var blogHtml = links.blog
-      ? '<a class="link-main" href="' + esc(links.blog) + '" target="_blank" rel="noopener"><span aria-hidden="true">📝</span> 블로그 시공 후기 <span class="arrow" aria-hidden="true">›</span></a>'
-      : '';
-
-    return '' +
-      '<article class="site-card">' +
+    var inner =
         '<div class="card-top">' +
           '<span class="tag ' + (isSkill ? 'tag-skill' : 'tag-general') + '">' + esc(site.tag || (isSkill ? '스킬도배' : '일반도배')) + '</span>' +
           '<span class="date">' + esc(site.date || '') + '</span>' +
         '</div>' +
         '<h3 class="card-title"><span class="br">[</span>' + esc(site.title) + '<span class="br">]</span></h3>' +
         '<p class="card-desc">' + esc(site.desc) + '</p>' +
-        (blogHtml ? '<div class="card-links">' + blogHtml + (chips ? '<div class="link-grid">' + chips + '</div>' : '') + '</div>' : (chips ? '<div class="link-grid">' + chips + '</div>' : '')) +
-      '</article>';
+        (links.blog
+          ? '<div class="card-cta"><span class="label"><span aria-hidden="true">📝</span> 블로그 시공 후기</span><span class="arrow" aria-hidden="true">›</span></div>'
+          : '');
+
+    // 카드 전체가 블로그 시공 후기 글로 바로 연결됩니다.
+    if (links.blog) {
+      return '<a class="site-card" href="' + esc(links.blog) + '" target="_blank" rel="noopener" aria-label="' + esc(site.title) + ' 블로그 시공 후기 보기">' + inner + '</a>';
+    }
+    return '<article class="site-card">' + inner + '</article>';
   }
 
   function render() {
