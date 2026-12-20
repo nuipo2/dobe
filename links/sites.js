@@ -15,6 +15,16 @@
  */
 window.HANEUL_SITES = [
   {
+    title: "천장 석고보드 파손·도배지 찢어짐 복구",
+    desc: "심하게 깨진 석고와 찢어진 기존 벽지를 감쪽같이 복원",
+    tag: "스킬도배",
+    category: "skill",
+    date: "2026.12",
+    links: {
+      blog: "https://blog.naver.com/nuipo/224524347640"
+    }
+  },
+  {
     title: "평택 죽백동 단독주택",
     desc: "25평 전체 도배·장판, 아트월부터 무몰딩 천장까지",
     tag: "일반도배",
