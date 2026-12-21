@@ -19,6 +19,16 @@
  */
 window.HARUKULTEM_ITEMS = [
   {
+    no: "2",
+    category: "식품/건강",
+    title: "그레인온 골드 카무트 브랜드밀 효소",
+    subtitle: "카무트® 호라산밀 발효효소 · 1일 1회 1포 간편 식후 루틴 (90g/30포)",
+    tags: ["카무트® 호라산밀", "발효효소", "1일 1포 · 30포"],
+    cta: "쿠팡에서 실시간 가격·구성 보기",
+    url: "https://link.coupang.com/a/jECXiEtyq4",
+    updatedAt: "2026-12-21"
+  },
+  {
     no: "1",
     category: "뷰티",
     title: "에이지투웨니스 시그니처 에센스 커버 팩트 인텐스",
@@ -29,3 +39,4 @@ window.HARUKULTEM_ITEMS = [
     updatedAt: "2026-12-21"
   }
 ];
+
