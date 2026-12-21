@@ -19,23 +19,13 @@
  */
 window.HARUKULTEM_ITEMS = [
   {
-    no: "3",
-    category: "식품/건강",
-    title: "칠레산 알이 큰 블루베리 125g",
-    subtitle: "로켓프레시 · 알 큰 생블루베리 (요거트볼·간식 추천)",
-    tags: ["로켓프레시", "생과일 125g", "요거트볼"],
-    cta: "쿠팡에서 실시간 가격·구성 보기",
-    url: "https://link.coupang.com/a/jEJ1q1dy4y",
-    updatedAt: "2026-12-21"
-  },
-  {
     no: "2",
     category: "식품/건강",
-    title: "그레인온 골드 카무트 브랜드밀 효소",
-    subtitle: "카무트® 호라산밀 발효효소 · 1일 1회 1포 간편 식후 루틴 (90g/30포)",
-    tags: ["카무트® 호라산밀", "발효효소", "1일 1포 · 30포"],
+    title: "칠레산 알이 큰 블루베리 125g",
+    subtitle: "로켓프레시 · 알 큰 생블루베리 (콩포트·토스트·요거트볼 추천)",
+    tags: ["로켓프레시", "생과일 125g", "콩포트·간식"],
     cta: "쿠팡에서 실시간 가격·구성 보기",
-    url: "https://link.coupang.com/a/jECXiEtyq4",
+    url: "https://link.coupang.com/a/jEJ1q1dy4y",
     updatedAt: "2026-12-21"
   },
   {
@@ -49,4 +39,3 @@ window.HARUKULTEM_ITEMS = [
     updatedAt: "2026-12-21"
   }
 ];
-
