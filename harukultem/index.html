@@ -469,7 +469,7 @@
     var footParts = ['가격·할인은 쿠팡에서 실시간 확인'];
     if (item.updatedAt) footParts.push('업데이트 ' + fmtDate(item.updatedAt));
 
-    return '<a class="item-card" href="' + esc(url) + '" target="_blank" rel="noopener noreferrer sponsored" aria-label="' + esc(pad + '번 ' + item.title + ' 쿠팡에서 보기")>' +
+    return '<a class="item-card" href="' + esc(url) + '" target="_blank" rel="noopener noreferrer sponsored" aria-label="' + esc(pad + '번 ' + item.title + ' 쿠팡에서 보기') + '">' +
         '<div class="card-top">' +
           '<span class="num">' + esc(pad) + '</span>' +
           '<span class="cat ' + catClass(item.category) + '">' + esc(item.category || '꿀템') + '</span>' +
